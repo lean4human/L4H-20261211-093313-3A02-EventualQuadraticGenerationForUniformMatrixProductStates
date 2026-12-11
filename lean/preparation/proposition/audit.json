@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Dimensions of one are included. Length one is included when it meets the threshold.",
+      "clause": "positive-complex-parameters",
+      "conclusion": "The ideal equality is asserted for each triple admitted by these positive-parameter restrictions and the threshold.",
+      "definitions": "Bond dimension indexes both matrix axes. Physical dimension indexes the matrix tuple and alphabet. Length indexes the positions of each word.",
+      "dependencies": "The finite index types express the ranges and the complex numbers give the coefficient field for the matrices.",
+      "hypotheses": "The implications exclude zero dimensions and length. All matrix entries and all cyclic tensor coordinates are complex.",
+      "nonvacuity": "The positive dimensions have admissible instances, and the zero matrix tuple is allowed at every such triple.",
+      "quantifiers": "The source ranges over all positive bond and physical dimensions and all positive lengths that meet the threshold.",
+      "scope_and_credit": "The parameter and field conventions come from Definition Two dot One and the opening paragraph of Section Two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At length one the coordinate is a single matrix trace. Periodic words have the same trace for all their rotated representatives.",
+      "clause": "ordered-trace-image",
+      "conclusion": "A coordinate function lies in the trace image exactly when all its coordinates are realized by that one matrix tuple.",
+      "definitions": "The finite list follows site order. Its matrix product is taken in that order, and the trace is evaluated on the product.",
+      "dependencies": "Cyclic trace invariance identifies the trace values on rotated words. The finite list product implements the ordering in Equation One.",
+      "hypotheses": "The tuple consists of arbitrary complex square matrices of the chosen bond dimension. Each letter uses the same matrix at every site.",
+      "nonvacuity": "Every tuple induces a coordinate function on the quotient by cyclic trace invariance. The zero tuple gives the zero function at positive length.",
+      "quantifiers": "For a given coordinate function there is one matrix tuple witnessing the trace equality for every word.",
+      "scope_and_credit": "Definition Two dot One and Equation One define this image of the uniform trace map. The source discusses reuse of the tuple immediately after that definition.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An orbit of a periodic word can have fewer elements than the chain length. It still contributes exactly one coordinate.",
+      "clause": "cyclic-ambient-vanishing-ideal",
+      "conclusion": "The ideal of the image equals the ideal of its Zariski closure because the zero set of each polynomial is Zariski closed.",
+      "definitions": "The quotient identifies words under repeated one-step rotation. The corresponding orbit sums form a basis of the cyclic tensor space.",
+      "dependencies": "The quotient represents the cyclic orbits of the finite rotation, and Mathlib provides the vanishing ideal for the resulting affine coordinate functions.",
+      "hypotheses": "The complex polynomial ring of the full cyclic ambient space has an independent variable for every orbit.",
+      "nonvacuity": "The trace image is nonempty and its ideal is proper, since the constant polynomial one does not vanish there.",
+      "quantifiers": "The trace condition ranges over all words and gives one coordinate per orbit. Ideal membership tests vanishing at every point of the image.",
+      "scope_and_credit": "The ambient space and closure are described on printed page five. The source uses sums over distinct cyclic permutations on page seven.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An integer threshold below zero can be replaced by zero. A length equal to a positive threshold is covered.",
+      "clause": "eventually-at-fixed-dimensions",
+      "conclusion": "Every positive length at or above the threshold must satisfy the same quadratic generation property for the fixed dimensions.",
+      "definitions": "The eventual range consists of positive integer lengths at least as large as the chosen threshold.",
+      "dependencies": "The order comparison is the natural number representation of the source inequality after restricting the lengths to positive integers.",
+      "hypotheses": "The two dimensions are positive before a threshold is chosen. The conclusion at a site count requires positive length and the threshold inequality.",
+      "nonvacuity": "There are arbitrarily large positive lengths for each chosen threshold, so its length implication cannot be made vacuous.",
+      "quantifiers": "The two universal dimension binders precede the existential threshold, which precedes the universal length binder.",
+      "scope_and_credit": "The per-pair eventual assertion is the affirmative content of Conjecture Three dot Twenty Five on printed page fifteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero polynomial satisfies the support condition and contributes no generator beyond zero. The zero ideal is generated in this sense.",
+      "clause": "homogeneous-quadratic-generation",
+      "conclusion": "The span is an ideal span, permitting polynomial multiples. Its equality with the whole vanishing ideal expresses generation.",
+      "definitions": "The sum of a monomial exponent vector is its total degree. The polynomial support selects the monomials with nonzero coefficient.",
+      "dependencies": "Mathlib supplies multivariate polynomial support, finite exponent sums and ideal span. The proof obligation is the equality of the two ideals.",
+      "hypotheses": "Each generator must vanish on the trace image and be homogeneous of degree two in the independent cyclic coordinates.",
+      "nonvacuity": "The span equality requires every vanishing polynomial to lie in the ideal of the quadrics, including any lower-degree relations if present.",
+      "quantifiers": "At each admissible triple the generator set includes exactly the ideal elements whose supported monomials have total degree two.",
+      "scope_and_credit": "Conjecture Three dot Twenty Five asks for quadrics. Theorem Three dot Twenty Four distinguishes linear forms, quadrics and cubics in the same ambient coordinates.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0d64948b84b7a8b1dd97c07baa2dd528386f6fc015a96a7974f40e9371160321",
+  "repository": "lean4human/L4H-20261211-093313-3A02-EventualQuadraticGenerationForUniformMatrixProductStates",
+  "reviewer_operation": "site-review-e0Kr4HFu2uxIDkuOvKd_4NSZyXklmCkR8T3wy3Ooing",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The five source anchors cover the complete conjecture in the first arXiv version. Definition Two dot One and Equation One give the positive parameter domain and the ordered traces. The cyclic tensor space and Zariski closure on printed page five and the orbit sums on page seven determine the polynomial ring and ideal. The preceding theorem distinguishes linear forms from quadrics. Conjecture Three dot Twenty Five supplies the per-pair threshold and the claim of generation by quadrics at every subsequent positive length. The affirmative claim is the proposition to be adjudicated.",
+  "source_digest": "fd4c8be6b59308746fbcdf49cd850753e16eb513add467818b4100852462fc0d",
+  "target_id": "proposition"
+}
